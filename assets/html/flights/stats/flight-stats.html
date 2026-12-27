@@ -200,15 +200,19 @@
     <script>
         // Aggregated data (no raw flight dates exposed)
         // Note: Total cost excludes flights marked as "Paid" or "Connecting"
-        const stats = {"totalFlights":114,"totalCost":855254,"totalHours":300,"uniqueAirports":27};
+        const stats = {"totalFlights":131,"totalCost":1046847,"totalHours":348,"uniqueAirports":28};
 
         // Conversion rate (approximate INR to USD)
         const usdConversionRate = 90;
 
         const usdAmount = '~$' + ((stats.totalCost / usdConversionRate) / 1000).toFixed(1) + 'k';
 
+        const formattedCost = stats.totalCost >= 100000
+            ? '₹' + (stats.totalCost / 100000).toFixed(1) + 'L'
+            : '₹' + (stats.totalCost / 1000).toFixed(0) + 'k';
+
         document.getElementById('total-flights').textContent = stats.totalFlights;
-        document.getElementById('total-cost').textContent = '₹' + (stats.totalCost / 1000).toFixed(0) + 'k';
+        document.getElementById('total-cost').textContent = formattedCost;
         document.getElementById('total-cost-tooltip').textContent = usdAmount;
         document.getElementById('total-hours').textContent = stats.totalHours + 'h';
         document.getElementById('unique-airports').textContent = stats.uniqueAirports;

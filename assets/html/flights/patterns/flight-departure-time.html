@@ -119,32 +119,7 @@
 
     <script>
         // Hourly data
-        const hourlyData = [
-            {"hour": 0, "count": 1, "period": "Night"},
-            {"hour": 1, "count": 0, "period": "Night"},
-            {"hour": 2, "count": 0, "period": "Night"},
-            {"hour": 3, "count": 2, "period": "Night"},
-            {"hour": 4, "count": 3, "period": "Early Morning"},
-            {"hour": 5, "count": 8, "period": "Early Morning"},
-            {"hour": 6, "count": 12, "period": "Early Morning"},
-            {"hour": 7, "count": 9, "period": "Morning"},
-            {"hour": 8, "count": 7, "period": "Morning"},
-            {"hour": 9, "count": 6, "period": "Morning"},
-            {"hour": 10, "count": 5, "period": "Morning"},
-            {"hour": 11, "count": 8, "period": "Morning"},
-            {"hour": 12, "count": 4, "period": "Afternoon"},
-            {"hour": 13, "count": 6, "period": "Afternoon"},
-            {"hour": 14, "count": 7, "period": "Afternoon"},
-            {"hour": 15, "count": 5, "period": "Afternoon"},
-            {"hour": 16, "count": 9, "period": "Evening"},
-            {"hour": 17, "count": 8, "period": "Evening"},
-            {"hour": 18, "count": 6, "period": "Evening"},
-            {"hour": 19, "count": 4, "period": "Evening"},
-            {"hour": 20, "count": 3, "period": "Night"},
-            {"hour": 21, "count": 2, "period": "Night"},
-            {"hour": 22, "count": 2, "period": "Night"},
-            {"hour": 23, "count": 1, "period": "Night"}
-        ];
+        const hourlyData = [{"hour":0,"count":4,"period":"Night"},{"hour":1,"count":4,"period":"Night"},{"hour":2,"count":3,"period":"Night"},{"hour":3,"count":2,"period":"Night"},{"hour":4,"count":3,"period":"Early Morning"},{"hour":5,"count":3,"period":"Early Morning"},{"hour":6,"count":10,"period":"Early Morning"},{"hour":7,"count":3,"period":"Morning"},{"hour":8,"count":8,"period":"Morning"},{"hour":9,"count":6,"period":"Morning"},{"hour":10,"count":6,"period":"Morning"},{"hour":11,"count":7,"period":"Morning"},{"hour":12,"count":3,"period":"Afternoon"},{"hour":13,"count":2,"period":"Afternoon"},{"hour":14,"count":5,"period":"Afternoon"},{"hour":15,"count":4,"period":"Afternoon"},{"hour":16,"count":5,"period":"Evening"},{"hour":17,"count":4,"period":"Evening"},{"hour":18,"count":2,"period":"Evening"},{"hour":19,"count":4,"period":"Evening"},{"hour":20,"count":8,"period":"Night"},{"hour":21,"count":14,"period":"Night"},{"hour":22,"count":13,"period":"Night"},{"hour":23,"count":8,"period":"Night"}];
 
         function drawChart() {
             // Clear existing chart
@@ -168,8 +143,10 @@
                 .range([Math.PI + rotationOffset, 3 * Math.PI + rotationOffset])
                 .padding(0.05);
 
+            const maxHourCount = d3.max(hourlyData, d => d.count);
+            const gridMax = Math.ceil(maxHourCount / 3) * 3;
             const radiusScale = d3.scaleLinear()
-                .domain([0, d3.max(hourlyData, d => d.count)])
+                .domain([0, gridMax])
                 .range([0, radius]);
 
             // Color scale - muted colors by period
@@ -268,7 +245,7 @@
             }
 
             // Add circular gridlines
-            const gridValues = [3, 6, 9, 12];
+            const gridValues = d3.range(3, gridMax + 1, 3);
             svg.selectAll('.grid-circle')
                 .data(gridValues)
                 .enter().append('circle')

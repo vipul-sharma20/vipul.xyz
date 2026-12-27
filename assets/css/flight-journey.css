@@ -177,29 +177,3 @@
 .diwali-table-wrapper td {
   padding: 12px 40px !important;
 }
-
-.prose details summary {
-  cursor: pointer;
-  font-weight: normal;
-  font-size: 0.9em;
-  margin-bottom: 10px;
-  list-style: none;
-}
-
-.prose details summary::-webkit-details-marker {
-  display: none;
-}
-
-.prose details summary::marker {
-  display: none;
-  content: '';
-}
-
-.prose details summary::before {
-  content: '▶ ';
-  font-size: 0.8em;
-}
-
-.prose details[open] summary::before {
-  content: '▼ ';
-}

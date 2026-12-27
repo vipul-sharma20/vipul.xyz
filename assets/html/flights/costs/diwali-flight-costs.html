@@ -197,56 +197,56 @@
   {
     "year": 2016,
     "cost": 14200.0,
-    "adjusted_cost": 20979.08,
+    "adjusted_cost": 21483.18,
     "airlines": "IndiGo",
     "num_flights": 2
   },
   {
     "year": 2017,
     "cost": 11200.0,
-    "adjusted_cost": 15766.24,
+    "adjusted_cost": 16397.92,
     "airlines": "IndiGo",
     "num_flights": 2
   },
   {
     "year": 2018,
     "cost": 10469.0,
-    "adjusted_cost": 14261.92,
+    "adjusted_cost": 14746.63,
     "airlines": "Air India, SpiceJet",
     "num_flights": 2
   },
   {
     "year": 2019,
     "cost": 13243.0,
-    "adjusted_cost": 17357.60,
+    "adjusted_cost": 17983.99,
     "airlines": "Air India, IndiGo",
     "num_flights": 2
   },
   {
     "year": 2021,
     "cost": 10058.0,
-    "adjusted_cost": 11919.74,
+    "adjusted_cost": 12185.27,
     "airlines": "IndiGo",
     "num_flights": 2
   },
   {
     "year": 2022,
     "cost": 18190.0,
-    "adjusted_cost": 20505.59,
+    "adjusted_cost": 20652.93,
     "airlines": "Air India, AirAsia India",
     "num_flights": 2
   },
   {
     "year": 2023,
     "cost": 10010.0,
-    "adjusted_cost": 10575.57,
+    "adjusted_cost": 10757.75,
     "airlines": "IndiGo",
     "num_flights": 2
   },
   {
     "year": 2024,
     "cost": 18320.0,
-    "adjusted_cost": 18320.0,
+    "adjusted_cost": 18759.68,
     "airlines": "Air India",
     "num_flights": 2
   },
@@ -254,7 +254,14 @@
     "year": 2025,
     "cost": 23919.0,
     "adjusted_cost": 23919.0,
-    "airlines": "IndiGo, Akasa",
+    "airlines": "Akasa Air, IndiGo",
+    "num_flights": 2
+  },
+  {
+    "year": 2026,
+    "cost": 26015.0,
+    "adjusted_cost": 26015.0,
+    "airlines": "Air India",
     "num_flights": 2
   }
 ];
@@ -321,7 +328,7 @@
                            Airlines: ${d.airlines}<br>
                            Flights: ${d.num_flights}<br>
                            Nominal: ₹${d.cost.toLocaleString()}<br>
-                           <span style="color: #90EE90;">Adjusted (2024): ₹${d.adjusted_cost.toLocaleString()}</span>`
+                           <span style="color: #90EE90;">Adjusted (2025): ₹${d.adjusted_cost.toLocaleString()}</span>${d.year === 2026 ? '<br><span style="color: #FFA500; font-size: 11px;">*2026 not adjusted (incomplete year)</span>' : ''}`
                         : `<strong>${d.year}</strong><br>
                            Airlines: ${d.airlines}<br>
                            Flights: ${d.num_flights}<br>
@@ -435,7 +442,7 @@
 
             // Y-axis label
             const yLabel = view === 'adjusted'
-                ? 'Cost (2024 Prices)'
+                ? 'Cost (2025 Prices)'
                 : 'Cost';
 
             svg.append('text')

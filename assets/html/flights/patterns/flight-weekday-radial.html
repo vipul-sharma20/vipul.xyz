@@ -119,15 +119,7 @@
 
     <script>
         // Aggregated data (no raw dates)
-        const weekdayData = [
-            {"day":"Sunday","dayNum":0,"count":14},
-            {"day":"Monday","dayNum":1,"count":23},
-            {"day":"Tuesday","dayNum":2,"count":11},
-            {"day":"Wednesday","dayNum":3,"count":19},
-            {"day":"Thursday","dayNum":4,"count":16},
-            {"day":"Friday","dayNum":5,"count":9},
-            {"day":"Saturday","dayNum":6,"count":22}
-        ];
+        const weekdayData = [{"day":"Sunday","dayNum":0,"count":18},{"day":"Monday","dayNum":1,"count":26},{"day":"Tuesday","dayNum":2,"count":15},{"day":"Wednesday","dayNum":3,"count":20},{"day":"Thursday","dayNum":4,"count":17},{"day":"Friday","dayNum":5,"count":11},{"day":"Saturday","dayNum":6,"count":24}];
 
         function drawChart() {
             // Clear existing chart
@@ -149,8 +141,10 @@
             .range([0, 2 * Math.PI])
             .padding(0.1);
 
+        const maxDayCount = d3.max(weekdayData, d => d.count);
+        const gridMax = Math.ceil(maxDayCount / 5) * 5;
         const radiusScale = d3.scaleLinear()
-            .domain([0, d3.max(weekdayData, d => d.count)])
+            .domain([0, gridMax])
             .range([0, radius]);
 
         // Color scale - distinct weekend vs weekday colors
@@ -225,7 +219,7 @@
             .text(d => d.day.substring(0, 3));
 
         // Add circular gridlines
-        const gridValues = [5, 10, 15, 20, 25];
+        const gridValues = d3.range(5, gridMax + 1, 5);
         svg.selectAll('.grid-circle')
             .data(gridValues)
             .enter().append('circle')

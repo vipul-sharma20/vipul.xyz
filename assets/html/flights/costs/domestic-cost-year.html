@@ -189,16 +189,94 @@
         // Note: Excludes flights marked as "Paid" or "Connecting"
         // For flights with pipe-separated costs (person|total), uses per-person cost for averages
         const yearData = [
-            { "year": 2016, "count": 3, "total": 19483, "average": 6494, "adjustedTotal": 28784, "adjustedAverage": 9594 },
-            { "year": 2017, "count": 8, "total": 34500, "average": 4312, "adjustedTotal": 48565, "adjustedAverage": 6070 },
-            { "year": 2018, "count": 5, "total": 31320, "average": 6264, "adjustedTotal": 42667, "adjustedAverage": 8533 },
-            { "year": 2019, "count": 6, "total": 28448, "average": 4741, "adjustedTotal": 37286, "adjustedAverage": 6214 },
-            { "year": 2020, "count": 4, "total": 25658, "average": 6414, "adjustedTotal": 32421, "adjustedAverage": 8105 },
-            { "year": 2021, "count": 6, "total": 32652, "average": 5442, "adjustedTotal": 38695, "adjustedAverage": 6449 },
-            { "year": 2022, "count": 9, "total": 63797, "average": 7088, "adjustedTotal": 71918, "adjustedAverage": 7990 },
-            { "year": 2023, "count": 14, "total": 93620, "average": 6687, "adjustedTotal": 98909, "adjustedAverage": 7064 },
-            { "year": 2024, "count": 9, "total": 87224, "average": 7901, "adjustedTotal": 87224, "adjustedAverage": 7901 },
-            { "year": 2025, "count": 9, "total": 77243, "average": 7749, "adjustedTotal": 77243, "adjustedAverage": 7749 }
+            {
+                        "year": 2016,
+                        "count": 3,
+                        "total": 19483,
+                        "average": 6494,
+                        "adjustedTotal": 29476,
+                        "adjustedAverage": 9825
+            },
+            {
+                        "year": 2017,
+                        "count": 8,
+                        "total": 34500,
+                        "average": 4312,
+                        "adjustedTotal": 50511,
+                        "adjustedAverage": 6314
+            },
+            {
+                        "year": 2018,
+                        "count": 5,
+                        "total": 31320,
+                        "average": 6264,
+                        "adjustedTotal": 44117,
+                        "adjustedAverage": 8823
+            },
+            {
+                        "year": 2019,
+                        "count": 6,
+                        "total": 28448,
+                        "average": 4741,
+                        "adjustedTotal": 38632,
+                        "adjustedAverage": 6439
+            },
+            {
+                        "year": 2020,
+                        "count": 4,
+                        "total": 25658,
+                        "average": 6414,
+                        "adjustedTotal": 32678,
+                        "adjustedAverage": 8170
+            },
+            {
+                        "year": 2021,
+                        "count": 6,
+                        "total": 32652,
+                        "average": 5442,
+                        "adjustedTotal": 39558,
+                        "adjustedAverage": 6593
+            },
+            {
+                        "year": 2022,
+                        "count": 9,
+                        "total": 63797,
+                        "average": 7088,
+                        "adjustedTotal": 72435,
+                        "adjustedAverage": 8048
+            },
+            {
+                        "year": 2023,
+                        "count": 14,
+                        "total": 93620,
+                        "average": 6687,
+                        "adjustedTotal": 100613,
+                        "adjustedAverage": 7187
+            },
+            {
+                        "year": 2024,
+                        "count": 9,
+                        "total": 87224,
+                        "average": 7901,
+                        "adjustedTotal": 89317,
+                        "adjustedAverage": 8091
+            },
+            {
+                        "year": 2025,
+                        "count": 8,
+                        "total": 71743,
+                        "average": 8030,
+                        "adjustedTotal": 71743,
+                        "adjustedAverage": 8030
+            },
+            {
+                        "year": 2026,
+                        "count": 13,
+                        "total": 118942,
+                        "average": 9149,
+                        "adjustedTotal": 118942,
+                        "adjustedAverage": 9149
+            }
         ];
 
         let currentView = 'nominal';
@@ -268,8 +346,8 @@
                            Flights: ${d.count}<br>
                            Nominal Total: ₹${d.total.toLocaleString()}<br>
                            Nominal Avg: ₹${d.average.toLocaleString()}<br>
-                           <span style="color: #90EE90;">Adjusted Total (2024): ₹${Math.round(d.adjustedTotal).toLocaleString()}</span><br>
-                           <span style="color: #90EE90;">Adjusted Avg (2024): ₹${Math.round(d.adjustedAverage).toLocaleString()}</span>${d.year === 2025 ? '<br><span style="color: #FFA500; font-size: 11px;">*2025 not adjusted (incomplete year)</span>' : ''}`
+                           <span style="color: #90EE90;">Adjusted Total (2025): ₹${Math.round(d.adjustedTotal).toLocaleString()}</span><br>
+                           <span style="color: #90EE90;">Adjusted Avg (2025): ₹${Math.round(d.adjustedAverage).toLocaleString()}</span>${d.year === 2026 ? '<br><span style="color: #FFA500; font-size: 11px;">*2026 not adjusted (incomplete year)</span>' : ''}`
                         : `<strong>${d.year}</strong><br>
                            Flights: ${d.count}<br>
                            Total Spent: ₹${d.total.toLocaleString()}<br>
@@ -329,7 +407,7 @@
 
             // Y-axis label
             const yLabel = view === 'adjusted'
-                ? 'Average Cost per Flight (2024 Prices)'
+                ? 'Average Cost per Flight (2025 Prices)'
                 : 'Average Cost per Flight';
 
             svg.append('text')

@@ -186,68 +186,59 @@
     <script>
         // Route data aggregated from flight list - all international destinations included
         const routeData = [
-            // Delhi routes
-            {from: "Varanasi", to: "Delhi", count: 1},
-            {from: "Hyderabad", to: "Delhi", count: 1},
-            {from: "Delhi", to: "Bangalore", count: 21},
-            {from: "Bangalore", to: "Delhi", count: 16},
-            {from: "Bagdogra", to: "Delhi", count: 1},
-            // Mumbai routes
+            {from: "Delhi", to: "Bangalore", count: 26},
+            {from: "Bangalore", to: "Delhi", count: 20},
             {from: "Bangalore", to: "Mumbai", count: 11},
-            {from: "Mumbai", to: "London", count: 1},
             {from: "Mumbai", to: "Bangalore", count: 10},
-            // Lucknow routes
-            {from: "Bangalore", to: "Lucknow", count: 5},
-            {from: "Lucknow", to: "Bangalore", count: 3},
-            // Goa routes
-            {from: "Bangalore", to: "Goa", count: 2},
-            {from: "Goa", to: "Bangalore", count: 2},
-            // Singapore routes (International)
+            {from: "Bangalore", to: "Lucknow", count: 6},
+            {from: "Lucknow", to: "Bangalore", count: 4},
+            {from: "Bangalore", to: "Bangkok", count: 3},
             {from: "Bangalore", to: "Singapore", count: 3},
-            {from: "Singapore", to: "Bangalore", count: 2},
-            // Bangkok routes (International)
-            {from: "Bangkok", to: "Phuket", count: 2},
+            {from: "Bangalore", to: "Goa", count: 2},
+            {from: "Bangalore", to: "Kanpur", count: 2},
             {from: "Bangkok", to: "Bangalore", count: 2},
-            {from: "Bangalore", to: "Bangkok", count: 2},
+            {from: "Bangkok", to: "Phuket", count: 2},
+            {from: "Goa", to: "Bangalore", count: 2},
+            {from: "Kanpur", to: "Bangalore", count: 2},
             {from: "Phuket", to: "Bangkok", count: 2},
-            // Kuala Lumpur routes (International)
-            {from: "Bangalore", to: "Kuala Lumpur", count: 1},
-            {from: "Kuala Lumpur", to: "Hochiminh", count: 1},
-            {from: "Kuala Lumpur", to: "Bangalore", count: 1},
-            // London routes (International)
-            {from: "London", to: "Bangalore", count: 1},
-            // Vietnam routes (International)
-            {from: "Hochiminh", to: "Da Nang", count: 1},
-            {from: "Hanoi", to: "Calcutta", count: 1},
-            {from: "Da Nang", to: "Hanoi", count: 1},
-            // Maldives routes (International)
-            {from: "Cochin", to: "Male", count: 1},
-            {from: "Male", to: "Bangalore", count: 1},
-            {from: "Bangalore", to: "Cochin", count: 1},
-            // Abu Dhabi routes (International)
-            {from: "Bangalore", to: "Abu Dhabi", count: 1},
+            {from: "Singapore", to: "Bangalore", count: 2},
             {from: "Abu Dhabi", to: "Bangalore", count: 1},
-            // Other domestic routes
-            {from: "Jabalpur", to: "Bangalore", count: 1},
-            {from: "Bangalore", to: "Port Blair", count: 1},
-            {from: "Bangalore", to: "Hyderabad", count: 1},
-            {from: "Bangalore", to: "Kanpur", count: 1},
             {from: "Allahabad", to: "Bangalore", count: 1},
-            {from: "Bangalore", to: "Bhopal", count: 1},
+            {from: "Bagdogra", to: "Delhi", count: 1},
+            {from: "Bangalore", to: "Abu Dhabi", count: 1},
             {from: "Bangalore", to: "Allahabad", count: 1},
-            {from: "Bhopal", to: "Bangalore", count: 1},
             {from: "Bangalore", to: "Bagdogra", count: 1},
-            {from: "Port Blair", to: "Bangalore", count: 1},
-            {from: "Calcutta", to: "Bangalore", count: 1},
-            {from: "Kanpur", to: "Bangalore", count: 1},
-            {from: "Bangalore", to: "Pune", count: 1},
+            {from: "Bangalore", to: "Bhopal", count: 1},
+            {from: "Bangalore", to: "Cochin", count: 1},
+            {from: "Bangalore", to: "Hyderabad", count: 1},
             {from: "Bangalore", to: "Jabalpur", count: 1},
-            {from: "Pune", to: "Bangalore", count: 1}
+            {from: "Bangalore", to: "Kuala Lumpur", count: 1},
+            {from: "Bangalore", to: "Port Blair", count: 1},
+            {from: "Bangalore", to: "Pune", count: 1},
+            {from: "Bangkok", to: "Chiang Mai", count: 1},
+            {from: "Bhopal", to: "Bangalore", count: 1},
+            {from: "Calcutta", to: "Bangalore", count: 1},
+            {from: "Chiang Mai", to: "Phuket", count: 1},
+            {from: "Cochin", to: "Male", count: 1},
+            {from: "Da Nang", to: "Hanoi", count: 1},
+            {from: "Hanoi", to: "Calcutta", count: 1},
+            {from: "Hochiminh", to: "Da Nang", count: 1},
+            {from: "Hyderabad", to: "Delhi", count: 1},
+            {from: "Jabalpur", to: "Bangalore", count: 1},
+            {from: "Kuala Lumpur", to: "Bangalore", count: 1},
+            {from: "Kuala Lumpur", to: "Hochiminh", count: 1},
+            {from: "London", to: "Bangalore", count: 1},
+            {from: "Male", to: "Bangalore", count: 1},
+            {from: "Mumbai", to: "London", count: 1},
+            {from: "Phuket", to: "Bangalore", count: 1},
+            {from: "Port Blair", to: "Bangalore", count: 1},
+            {from: "Pune", to: "Bangalore", count: 1},
+            {from: "Varanasi", to: "Delhi", count: 1}
         ];
 
         // Define international cities
         const internationalCities = new Set([
-            "Singapore", "Bangkok", "Phuket", "Kuala Lumpur",
+            "Singapore", "Bangkok", "Phuket", "Chiang Mai", "Kuala Lumpur",
             "London", "Hochiminh", "Da Nang", "Hanoi", "Male", "Abu Dhabi"
         ]);
 

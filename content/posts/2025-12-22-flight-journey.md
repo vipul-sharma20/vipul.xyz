@@ -34,12 +34,12 @@ I'll be keeping all the stats in this post updated from time to time (maybe
 once a few months). I'll keep it as a manual process intentionally. <br><br>
 While the visualizations will have an eventual consistency, the text content
 might still be out-of-date and remain as a reflection of when it was originally
-written in November 2025
+written in November 2025. _(last updated: December 2026)_
 {: .notice--info}
 
 ## My Flights
 
-Below is a map of all my 114 flights since 2016. I have also created an
+Below is a map of all my 131 flights since 2016. I have also created an
 animated view for myself that plays all the flight travels in chronological
 order. I'll be adding annotations, stories etc. for all my travels and maintain
 a nice travel log. It'll act as a story view but I'll keep that for myself.
@@ -60,13 +60,13 @@ Post Covid lockdown relaxations, I started traveling more for vacations with
 friends. This was also because I had enough money to do so and hence an
 increasing trend in flight journeys post Covid.
 
-My first International flight was in 2022. Since then, I have taken 26
-international flights which makes it a little over 20% of all my flights.
+My first International flight was in 2022. Since then, I have taken 29
+international flights which makes it a little over 22% of all my flights.
 
 <iframe class="viz-iframe" src="{{ site.baseurl }}/assets/html/flights/maps/flight-routes-chord.html" width="100%" height="720px" frameborder="0" scrolling="no"></iframe>
 
-The Delhi-Bengaluru route for obvious reasons dominates my travel with 21
-flights Delhi → Bengaluru and 16 flights Bengaluru → Delhi, which are around
+The Delhi-Bengaluru route for obvious reasons dominates my travel with 26
+flights Delhi → Bengaluru and 20 flights Bengaluru → Delhi, which are over
 one-third of all my flights. These are flights between my work city in
 Bengaluru and my hometown, Delhi.
 
@@ -89,6 +89,7 @@ November.
 
 | Year | Diwali Date |
 |:----:|:-----------:|
+| 2026 | November 8  |
 | 2025 | October 20  |
 | 2024 | November 1  |
 | 2023 | November 12 |
@@ -104,7 +105,7 @@ November.
 
 </details>
 
-April and August happen to be my least travel months in the last 9 years.
+April and August happen to be my least travel months in the last 10 years.
 
 2018 had the longest period (7 months) when I didn't take any flights. This was
 the time when I started my new job (which is still my current employer). And
@@ -115,19 +116,21 @@ Diwali to my hometown. Interestingly, even in the year of Covid lockdown, in
 <iframe class="viz-iframe" src="{{ site.baseurl }}/assets/html/flights/patterns/flight-weekday-radial.html" width="100%" height="580px" frameborder="0" scrolling="no"></iframe>
 
 General trend to notice is that most of the start of my journey is on Saturday
-(23 flights) and return flights are on Monday (22 flights). This is because the
+(26 flights) and return flights are on Monday (24 flights). This is because the
 most expensive flights have been on Fridays for the destinations I have been to
 and Sunday being the most expensive for return travels. This also explains why
 Fridays have the least number of flights.
 
 <iframe class="viz-iframe" src="{{ site.baseurl }}/assets/html/flights/patterns/flight-departure-time.html" width="100%" height="580px" frameborder="0" scrolling="no"></iframe>
 
-Almost 50% of my flights have been between 04:00 - 12:00 (early morning /
-morning) and TBH, I don't like these flights. One good thing about these
-flights is that I don't have to face peak Bengaluru traffic if I am
-departing/arriving in this time slot.
+Around 43% of my flights have been between night departures between 20:00 -
+03:59 which peaks around 21:00 - 22:00. Another ~35% are early morning /
+morning flights between 04:00 - 11:59 and TBH, I don't like these flights. One
+good thing about these flights is that I don't have to face peak Bengaluru
+traffic if I am departing/arriving in this time slot.
 
-Interesting observation is that I have never taken a flight between 01:00 - 03:00.
+Late-night departures (01:00 - 03:59) are still rare, with just 9 flights
+across all 10 years.
 
 <iframe class="viz-iframe" src="{{ site.baseurl }}/assets/html/flights/stats/flight-airlines.html" width="100%" height="600px" frameborder="0" scrolling="no"></iframe>
 
@@ -149,9 +152,9 @@ considering a few dimensions.
 
 <iframe class="viz-iframe" src="{{ site.baseurl }}/assets/html/flights/costs/flight-cost-timeline.html" width="100%" height="380px" frameborder="0" scrolling="no"></iframe>
 
-Out of the 114 total flights, 14 flights were paid for and there were 6 that
-were connecting. Which makes a total of ₹855k (~$10k) spent for effectively 94
-flights.
+Out of the 131 total flights, 13 flights were paid for and there were 8 that
+were connecting. Which makes a total of ₹10.5L (~$11.6k) spent for effectively
+110 flights.
 
 <iframe class="viz-iframe" src="{{ site.baseurl }}/assets/html/flights/costs/all-flights-booking-advance.html" width="100%" height="690px" frameborder="0" scrolling="no"></iframe>
 
@@ -166,10 +169,11 @@ have a fair analysis of trends of domestic flight costs only.
 
 <iframe class="viz-iframe" src="{{ site.baseurl }}/assets/html/flights/costs/domestic-cost-year.html" width="100%" height="490px" frameborder="0" scrolling="no"></iframe>
 
-2024 appears to have higher absolute average costs at ₹7,901 average, the
-inflation adjusted view *(you can click on the button on the chart to switch to
-inflation adjusted view)* however shows that the real cost increase is more
-moderate than it seems.
+While absolute average costs have climbed to a peak of ₹9,149 in 2026 (from
+₹7,901 in 2024 and ₹8,030 in 2025), the inflation-adjusted view *(you can click
+on the button on the chart to switch to inflation adjusted view)* shows that
+the real cost increase is more moderate than it seems. In 2025 prices, 2016 was
+actually the highest at ₹9,825.
 
 Overall, based on my flight experience/data, domestic flight prices have
 increased, but not as dramatically when accounting for overall inflation.

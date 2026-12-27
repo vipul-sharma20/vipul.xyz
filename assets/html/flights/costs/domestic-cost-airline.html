@@ -180,83 +180,75 @@
         const allData = [
   {
     "airline": "IndiGo",
-    "count": 36,
-    "total": 212027,
-    "average": 5618,
-    "adjustedTotal": 249956,
-    "adjustedAverage": 6672
+    "count": 43,
+    "total": 267667,
+    "average": 5997,
+    "adjustedTotal": 310655,
+    "adjustedAverage": 6992
   },
   {
     "airline": "Air India",
-    "count": 10,
-    "total": 83564,
-    "average": 7606,
-    "adjustedTotal": 89022,
-    "adjustedAverage": 8152
+    "count": 12,
+    "total": 109579,
+    "average": 8506,
+    "adjustedTotal": 116569,
+    "adjustedAverage": 9089
   },
   {
     "airline": "AirAsia India",
     "count": 9,
     "total": 67146,
     "average": 7460,
-    "adjustedTotal": 78856,
-    "adjustedAverage": 8761
+    "adjustedTotal": 80536,
+    "adjustedAverage": 8948
+  },
+  {
+    "airline": "Akasa Air",
+    "count": 7,
+    "total": 60630,
+    "average": 8661,
+    "adjustedTotal": 61228,
+    "adjustedAverage": 8747
   },
   {
     "airline": "SpiceJet",
     "count": 5,
     "total": 37207,
     "average": 6171,
-    "adjustedTotal": 43024,
-    "adjustedAverage": 7335
+    "adjustedTotal": 43981,
+    "adjustedAverage": 7496
   },
   {
     "airline": "Vistara",
     "count": 5,
     "total": 29285,
     "average": 5857,
-    "adjustedTotal": 31573,
-    "adjustedAverage": 6314
-  },
-  {
-    "airline": "Akasa",
-    "count": 3,
-    "total": 25721,
-    "average": 8573,
-    "adjustedTotal": 25721,
-    "adjustedAverage": 8573
+    "adjustedTotal": 32317,
+    "adjustedAverage": 6463
   },
   {
     "airline": "GoAir",
     "count": 2,
     "total": 15395,
     "average": 7697,
-    "adjustedTotal": 17851,
-    "adjustedAverage": 8925
+    "adjustedTotal": 18134,
+    "adjustedAverage": 9067
+  },
+  {
+    "airline": "Air India Express",
+    "count": 1,
+    "total": 10378,
+    "average": 10378,
+    "adjustedTotal": 10378,
+    "adjustedAverage": 10378
   },
   {
     "airline": "Jet Airways",
     "count": 1,
     "total": 10100,
     "average": 10100,
-    "adjustedTotal": 13759,
-    "adjustedAverage": 13759
-  },
-  {
-    "airline": "Akasa Air",
-    "count": 1,
-    "total": 8000,
-    "average": 8000,
-    "adjustedTotal": 8452,
-    "adjustedAverage": 8452
-  },
-  {
-    "airline": "VietJet Air",
-    "count": 1,
-    "total": 5500,
-    "average": 5500,
-    "adjustedTotal": 5500,
-    "adjustedAverage": 5500
+    "adjustedTotal": 14227,
+    "adjustedAverage": 14227
   }
 ];
 
@@ -328,8 +320,8 @@
                            Flights: ${d.count}<br>
                            Nominal Total: ₹${d.total.toLocaleString()}<br>
                            Nominal Avg: ₹${d.average.toLocaleString()}<br>
-                           <span style="color: #90EE90;">Adjusted Total (2024): ₹${d.adjustedTotal.toLocaleString()}</span><br>
-                           <span style="color: #90EE90;">Adjusted Avg (2024): ₹${d.adjustedAverage.toLocaleString()}</span>`
+                           <span style="color: #90EE90;">Adjusted Total (2025): ₹${d.adjustedTotal.toLocaleString()}</span><br>
+                           <span style="color: #90EE90;">Adjusted Avg (2025): ₹${d.adjustedAverage.toLocaleString()}</span>`
                         : `<strong>${d.airline}</strong><br>
                            Flights: ${d.count}<br>
                            Total Spent: ₹${d.total.toLocaleString()}<br>
@@ -394,7 +386,7 @@
 
             // X-axis label
             const xLabel = view === 'adjusted'
-                ? 'Average Cost per Flight (2024 Prices)'
+                ? 'Average Cost per Flight (2025 Prices)'
                 : 'Average Cost per Flight';
 
             svg.append('text')

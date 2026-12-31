@@ -25,7 +25,7 @@ made along the way, and the lessons I learned.
 I once shared a [post about building my first mechanical
 keyboard][mechanical-keyboard], though that was mostly just assembling
 pre-bought parts. In 2021, I discovered the [Lily58][lily58], an open-source
-keyboard. I ordered a build kit from [Keyhive][keyhive], which was shipped from
+keyboard. I ordered a build kit from Keyhive, which was shipped from
 the US and ended up being quite expensive due to customs fees. After receiving
 the kit, I spent a few hours working on it and [posted a journal
 entry][lily58-first-try] about the partial build. That’s when I realized I had
@@ -299,9 +299,8 @@ Additionally, I 3D printed [plates](#5-putting-the-plates-and-switches) and
 
 
 [mechanical-keyboard]: https://vipul.xyz/random/building-mechanical-keyboard/
-[lily58-first-try]: http://localhost:4000/journal/2021-09-26/#building-my-own-lily58-split-keyboard 
+[lily58-first-try]: https://vipul.xyz/journal/2021-09-26/#building-my-own-lily58-split-keyboard
 [lily58]: https://github.com/kata0510/Lily58
-[keyhive]: https://keyhive.xyz/
 [keebs]: https://github.com/vipul-sharma20/keebs/tree/main/lily58
 [gerber]: https://github.com/vipul-sharma20/keebs/tree/main/lily58/PCB
 [lioncircuits]: https://www.lioncircuits.com/
